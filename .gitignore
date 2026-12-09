@@ -1,0 +1,35 @@
+
+# Generated files
+target/
+output/
+
+# IntelliJ IDEA
+.idea/
+*.iws
+*.iml
+*.ipr
+
+# Eclipse / Spring Tool Suite
+.apt_generated
+.classpath
+.factorypath
+.project
+.settings
+.springBeans
+.sts4-cache
+
+# NetBeans
+/nbproject/private/
+/nbbuild/
+/dist/
+/nbdist/
+/.nb-gradle/
+
+# VS Code
+.vscode/
+
+# Keep Maven Wrapper scripts and configuration
+# (Do not ignore mvnw, mvnw.cmd, or .mvn/wrapper/maven-wrapper.properties)
+
+# Temporary test files
+test-data/
